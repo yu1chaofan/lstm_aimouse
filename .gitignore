@@ -1,0 +1,9 @@
+*.h5
+old_data/
+__pycache__/
+*.pyc
+*step*
+test_mouse_pipeline.py
+requirements.txt
+usage_guide.md
+*.csv
