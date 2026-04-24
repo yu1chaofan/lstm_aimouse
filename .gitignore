@@ -1,61 +1,40 @@
-```python
-# Compiled Python files
-*.pyc
+```
+# Dependencies
 __pycache__/
-
-# Virtual environments
-venv/
+*.pyc
+*.pyo
+*.pyd
 .venv/
+venv/
+env/
 .env
 .env.local
-*.env.*
+.env.*
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
 
 # Logs
 *.log
 
-# Temporary files
-*.tmp
-*.swp
-
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# OS generated files
+# OS
 .DS_Store
 Thumbs.db
 
-# Build artifacts
-build/
-dist/
-*.so
-*.dylib
-*.dll
-
-# Package management
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# Coverage
+.coverage
+htmlcov/
+coverage/
 
 # Testing
 .pytest_cache/
 .mypy_cache/
-.hypothesis/
-
-# Distribution / packaging
-*.egg-info/
-.Python
-pip-log.txt
-pip-delete-this-directory.txt
-
-# IDE
-*.swp
-*.swo
-*~
 ```
